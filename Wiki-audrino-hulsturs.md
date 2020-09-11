@@ -6,4 +6,3 @@ Að hafa nógu mikið pláss fyrir í hulstrinu
 Að hanna lok sem passaði við grunninn
 
 Verkferli: Til þess að hanna þetta hulstur notaði ég Tinkercad til þess að búa til hulstrið. Forritið hjálpaði mér að átta mig á því hversu stórt eitthvað er til dæmis hversu stórt audrino stikkið sjálft er og hversu stór göt þurfa að vera fyrir tengi o.s.frv.
-![](file:///C:/Users/saebjorn/Pictures/Screenshots/Screenshot%20(3).png)
