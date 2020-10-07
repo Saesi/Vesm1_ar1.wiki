@@ -9,4 +9,4 @@ Verkferli: Til þess að hanna þetta hulstur notaði ég Tinkercad til þess a�
 
 myndir:
 
-![](https://github.com/Saesi/Vesm1_ar1/blob/master/Screenshot%20(3).png)  ![](https://github.com/Saesi/Vesm1_ar1/blob/master/Screenshot%20(2).png)   ![](https://github.com/Saesi/Vesm1_ar1/blob/master/20201007_170020.jpg)    
+![](https://github.com/Saesi/Vesm1_ar1/blob/master/Screenshot%20(3).png)  ![](https://github.com/Saesi/Vesm1_ar1/blob/master/Screenshot%20(2).png)   ![](https://github.com/Saesi/Vesm1_ar1/blob/master/20201007_170020.jpg)    ![](https://github.com/Saesi/Vesm1_ar1/blob/master/20201007_170016.jpg)
