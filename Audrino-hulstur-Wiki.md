@@ -7,4 +7,6 @@ Að hanna lok sem passaði við grunninn
 
 Verkferli: Til þess að hanna þetta hulstur notaði ég Tinkercad til þess að búa til hulstrið. Forritið hjálpaði mér að átta mig á því hversu stórt eitthvað er til dæmis hversu stórt audrino stikkið sjálft er og hversu stór göt þurfa að vera fyrir tengi o.s.v.
 
-myndir: ![](https://github.com/Saesi/Vesm1_ar1/blob/master/Screenshot%20(3).png)  ![](https://github.com/Saesi/Vesm1_ar1/blob/master/Screenshot%20(2).png)
+myndir:
+
+![](https://github.com/Saesi/Vesm1_ar1/blob/master/Screenshot%20(3).png)  ![](https://github.com/Saesi/Vesm1_ar1/blob/master/Screenshot%20(2).png)
