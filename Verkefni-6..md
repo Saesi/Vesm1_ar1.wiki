@@ -2,4 +2,4 @@
 Til að lyfta 300g þarf ég mótor í þessu dæmi, mótorinn sem ég nota er hér: [smelltu hérna til að sjá mótorinn](https://kinmoremotor.com/product/dc-motor/ff-031va/). Mótor þessi hefur: 3Ncm í snúningsvægi og eftir því er einfalt að finna gírhlutfallið og er reiknað svona: 300g/3Ncm = 100 og hlutfallið hér er 1/100 og þá væri hægt að setja nokkur gírahlutföll saman svona: 1/4 x 1/5 x 1/5 = 1/100 Sjá mynd:
 
 
-![](https://github.com/Saesi/Vesm1_ar1/commit/bbf8a9f8af42c0e3d305f2d1244480c40b89f3a6)
+![](https://github.com/Saesi/Vesm1_ar1/blob/master/Screenshot%20(12).png)
