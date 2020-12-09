@@ -4,4 +4,4 @@ Hér eru ljósmyndir og myndbönd af verkefninu:
 
 ![](https://github.com/Saesi/Vesm1_ar1/blob/master/20201128_124604.jpg)
 
-![](https://github.com/Saesi/Vesm1_ar1/blob/master/20201128_124721.mp4)
+[Myndband 1](https://github.com/Saesi/Vesm1_ar1/blob/master/20201128_124721.mp4)
