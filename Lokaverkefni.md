@@ -5,4 +5,5 @@ Lokaverkefni
 
 Ég setti óvart einni fleirri holu en ég náði að tengja þær saman og lagaði vandamálið.
 
+Svona lítur verkefnið út:
 [mydband](https://github.com/Saesi/Vesm1_ar1/blob/master/20201128_124721.mp4)
