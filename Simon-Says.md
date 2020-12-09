@@ -1,6 +1,7 @@
 Hér eru ljósmyndir og myndbönd af verkefninu:
 
 "Teikning" af hönnuninni:
+
 ![](https://github.com/Saesi/Vesm1_ar1/blob/master/Screenshot%20(11).png)
 
 Mynd af samsettningu:
