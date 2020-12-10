@@ -4,4 +4,5 @@ Til að lyfta 300g þarf ég mótor í þessu dæmi, mótorinn sem ég nota er h
 
 ![](https://github.com/Saesi/Vesm1_ar1/blob/master/Screenshot%20(13).png)
 
+Notað eru 3 talíur vegna þess að lyftigetan sem mótorinn og gírarnir þurfa að gefa frá sér fjórþungurinn af þyngd kubbsins.
 ![](https://github.com/Saesi/Vesm1_ar1/blob/master/Screenshot%20(12).png)
